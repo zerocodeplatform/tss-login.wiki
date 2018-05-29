@@ -35,4 +35,4 @@ this.options={
       dataset:''
     }
 ***
-* Modify the tag in **app.component.html** to `<tss-login [options]="options"></tss-login>`
+* Modify the tag in **app.component.html** to **`<tss-login [options]="options"></tss-login>`**
