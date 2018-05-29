@@ -27,7 +27,6 @@ library(**`<tss-login></tss-login>`**).
 * Now assign json to options as:
 
 ***
-[tssLogin](https://angular-rvwdtg.stackblitz.io)
 `this.options={`
        `name:'',`
        `displayName:'vricky',`
